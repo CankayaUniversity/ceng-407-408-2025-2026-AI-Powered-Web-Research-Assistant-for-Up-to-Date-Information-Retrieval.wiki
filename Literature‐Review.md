@@ -1,3 +1,9 @@
+* Ahmet Buğra ARSLAN
+* Ege ALTUĞ
+* Eren TÜRKMEN
+* İbrahim Efe ÇELEMEN
+* Yaşar Kağan ŞAHBAZ
+
 # Table of Contents
 
 * [Abstract](#abstract)
