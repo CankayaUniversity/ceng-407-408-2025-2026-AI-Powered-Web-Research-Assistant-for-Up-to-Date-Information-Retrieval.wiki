@@ -1,7 +1,10 @@
-#AI-Powered Web Research Assistant 
+### AI-Powered Web Research Assistant 
+
 Welcome to the official Wiki of our graduation project. This project is being developed as part of the CENG 407 course at Çankaya University, Computer Engineering Department.
 
+### Project Overview 
 
+Our project focuses on solving the "hallucination" and "static knowledge" problems of traditional Large Language Models (LLMs). We are developing an intelligent assistant that utilizes Retrieval-Augmented Generation (RAG) to provide accurate, real-time, and verifiable information by gathering data directly from the web.
 
 
 
