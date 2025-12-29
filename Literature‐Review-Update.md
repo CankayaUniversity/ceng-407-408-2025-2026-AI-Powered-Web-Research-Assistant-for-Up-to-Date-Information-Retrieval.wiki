@@ -1,4 +1,4 @@
-**ÇANKAYA UNIVERSITY**
+### **ÇANKAYA UNIVERSITY**
 
 **COMPUTER ENGINEERING DEPARTMENT**
 
@@ -33,7 +33,7 @@ develop an AI assistant tool that utilizes web crawlers and search
 engine APIs to retrieve real-time information from credible online
 sources, without having to rely on training knowledge.
 
-1.  **Introduction**
+1.  ### **Introduction**
 
 Reliable access to valid, up to date information is a critical
 requirement for both organizations and individuals alike. While modern
@@ -205,7 +205,7 @@ insufficient or conflicting, the proposed system aims to provide more
 reliable and transparent results compared to existing AI-powered search
 assistants.
 
-**3. Project Goals and Problem Definition**
+### **3. Project Goals and Problem Definition**
 
 Modern AI models possess impressive understanding and reasoning
 capabilities but they aren't fully equipped to deal with constantly
@@ -272,7 +272,7 @@ exploration and unreliable LLM generation. While this project doesn't
 attempt to replace either search engines or LLMs, it combines both their
 strengths while trying to minimize their disadvantages.
 
-**4. Technologies and Tools**
+### **4. Technologies and Tools**
 
 The AI-Powered Web Research Assistant is developed using commonly
 available tools and frameworks that support web data retrieval, language
@@ -420,7 +420,7 @@ certain strategies.
 - **Timeline Strategy**: Prefer more recent data between publications
   with different publication times.
 
-**5. System Architecture**
+### **5. System Architecture**
 
 The system is composed of four sublevels.
 
@@ -488,7 +488,7 @@ Retrieved pages are also cached to further reduce repeated requests.
 These measures ensure that retrieval errors happen less frequently and
 helps to improve overall reliability.
 
-**6. Conclusion**
+### **6. Conclusion**
 
 AI-Powered Web Research Assistant aims to address the main limitation of
 Large Language Models when it comes to up to date information retrieval,
@@ -510,7 +510,7 @@ limitations, external data quailty, ambiguity and data crawler blockage,
 the overall framework allows it to function more reliably than a
 standard LLM.
 
-**References**
+### **References**
 
 **\[1\]** T. B. Brown et al., *Language Models are Few-Shot Learners*,
 NeurIPS 2020
