@@ -19,4 +19,4 @@ Group Members:
 Supervisor:Faris Serdar Taşel
 ## Project Report
 [CENG 407 Project Report](CENG-407-PROJECT-REPORT-FINAL.pdf)
-[Project Presentation (PDF)](https://github.com/<USER>/<REPO>/blob/main/docs/AI-Powered Web Research Assistant.pdf)
+
