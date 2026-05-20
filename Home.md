@@ -20,4 +20,4 @@ Supervisor:Faris Serdar Taşel
 ## Project Report
 [CENG 407 Project Report](CENG-407-PROJECT-REPORT-FINAL.pdf)
 ## Project Poster
-
+[AI_Web_Research_Assistant_Poster.pdf](https://github.com/user-attachments/files/28070247/AI_Web_Research_Assistant_Poster.pdf)
