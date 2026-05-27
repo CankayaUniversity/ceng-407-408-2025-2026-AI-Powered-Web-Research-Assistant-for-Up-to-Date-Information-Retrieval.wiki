@@ -301,7 +301,7 @@ one-line SystemMessage with today’s ISO date.
 6. /ask_agent a legacy non-streaming JSON endpoint kept for Swagger / command-line
 testing.
 
-#The UI in Detail
+# The UI in Detail
 ---
 The SPA is intentionally minimal and self-contained.
 index.html Sidebar (brand, new-chat button, search input, chat list, status pill) + Main (header
