@@ -18,7 +18,9 @@ Group Members:
 
 Supervisor:Faris Serdar Taşel
 ## Project Report
-[CENG 408 Project Report]
-[CENG 408 Project Report](Ceng 408 final report (1).pdf)
+[CENG 408 Project Report](Ceng 408 final r
+[Ceng.408.final.report.1.pdf](https://github.com/user-attachments/files/28314774/Ceng.408.final.report.1.pdf)
+eport (1).pdf)
+
 ## Project Poster
 [AI_Web_Research_Assistant_Poster.pdf](https://github.com/user-attachments/files/28070247/AI_Web_Research_Assistant_Poster.pdf)
