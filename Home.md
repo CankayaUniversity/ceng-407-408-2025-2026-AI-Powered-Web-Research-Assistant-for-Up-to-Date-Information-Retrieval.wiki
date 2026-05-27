@@ -22,3 +22,7 @@ Supervisor:Faris Serdar Taşel
 
 ## Project Poster
 [AI_Web_Research_Assistant_Poster.pdf](https://github.com/user-attachments/files/28070247/AI_Web_Research_Assistant_Poster.pdf)
+
+## Project Presantation
+
+
