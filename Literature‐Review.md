@@ -30,9 +30,27 @@
 
 # Abstract
 ---
-Acquiring accurate and up to date information can be as challenging as it is essential for students, researchers and businesses. While advanced AI systems allow for much faster retrieval of information, they rely on pretrained, static datasets which might not be accurate on particular queries, especially for queries which require fresh data.
+Acquiring accurate and up-to-date information is as essential as it is challenging for students,
+researchers and professionals. Large Language Models (LLMs) offer fast, conversational access to
+knowledge but rely on static training data and exhibit hallucination behaviour on time-sensitive
+queries. Conversely, search engines surface fresh content but force the user to manually evaluate
+and synthesise across sources.
 
-Another problem with the usage of AI tools is their tendency to hallucinate data, which further lowers reliability. The goal of this project is to develop an AI assistant tool that utilizes web crawlers and search engine APIs to retrieve real-time information from credible online sources, without having to rely on training knowledge.
+This project delivers an AI-Powered Web Research Assistant that bridges that gap: a locallyhosted research agent that performs live web retrieval via search APIs, classifies sources by
+reputation tier, runs an LLM as a reasoning/summarisation layer over the retrieved evidence
+(Retrieval-Augmented Generation), and presents the answer to the user together with transparent
+source citations and continuous trust signals.
+
+The CENG 407 phase produced the literature review, product specification and high-level
+architecture. The CENG 408 phase delivered a fully working end-to-end implementation: a
+FastAPI backend, a single-page web UI, three swappable local LLMs through Ollama (Llama 3.1
+8B, Qwen 2.5 7B, Llama 3.2 3B), real-time Server-Sent Events tracing, persistent chat memory, a
+24-hour result cache, source-quality tiering with continuous trust metrics and a complete test harness. The architecture was revised during 408 in three significant ways which are documented
+in Section 4.
+This report carries forward the parts of the 407 deliverable that remain valid, revises the
+architecture section to reflect the as-built system, and adds three new sections required by the 408
+specification: Implementation Details (with an iteration log of every meaningful design change
+made during the semester), Testing & Validation, and Conclusion & Future Work. 
 
 # Introduction
 ---
