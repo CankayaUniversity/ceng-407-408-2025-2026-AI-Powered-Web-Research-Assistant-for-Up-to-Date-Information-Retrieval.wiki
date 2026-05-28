@@ -1,6 +1,6 @@
 ### AI-Powered Web Research Assistant 
 
-Welcome to the official Wiki of our graduation project. This project is being developed as part of the CENG 407 course at Çankaya University, Computer Engineering Department.
+Welcome to the official Wiki of our graduation project. This project is being developed as part of the CENG 407-408 course at Çankaya University, Computer Engineering Department.
 
 ### Project Overview 
 
