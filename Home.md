@@ -23,7 +23,7 @@ Supervisor:Faris Serdar Taşel
 ## Project Poster
 [AI Web Research Assistant Poster](https://github.com/user-attachments/files/28070247/AI_Web_Research_Assistant_Poster.pdf)
 
-## Project Presantation
+## Project Presentation
 [AI Web Research Assistant Presantation](https://github.com/user-attachments/files/28314898/ai.powered.sunum.pptx)
 
 ## Project Demo Youtube Link
