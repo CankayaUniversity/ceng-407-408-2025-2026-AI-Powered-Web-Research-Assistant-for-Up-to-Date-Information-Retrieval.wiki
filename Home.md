@@ -26,5 +26,9 @@ Supervisor:Faris Serdar Taşel
 ## Project Presantation
 [AI_Web_Research_Assistant_Presantation](https://github.com/user-attachments/files/28314898/ai.powered.sunum.pptx)
 
+## Project Demo Youtube Link
+
+https://youtu.be/svN72OI3L4c
+
 
 
